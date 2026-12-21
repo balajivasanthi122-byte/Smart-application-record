@@ -64,8 +64,8 @@ void loop() {
 ```
 
 ### Expected Output
-**Button pressed -> indicator LED ON.**  
-**Potentiometer rotated -> ADC value changes -> PWM LED brightness changes.**
+<img width="587" height="735" alt="Screenshot 2026-12-21 174753" src="https://github.com/user-attachments/assets/169c6eee-6539-46ae-90ba-7a627f65f8eb" />
+
 
 ### Result
 The student successfully demonstrates digital input/output, ADC reading and PWM control.
